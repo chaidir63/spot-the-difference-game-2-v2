@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#172f30">
+<title>18 Scenes x 8 Differences: Atlas of Small Things Spot-the-Difference, 6 Change Types, 4 Modes, 3 Hints</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#panels">Skip to pictures</a>
+<div id="app">
+  <header class="topbar">
+    <button id="map-button" class="brand" aria-label="Atlas of Small Things — open chapter map"><span class="brand-icon">◎</span><span><b>ATLAS</b><i>of small things</i></span></button>
+    <span class="top-subtitle">A SPOT-THE-DIFFERENCE JOURNEY</span>
+    <span id="chapter-chip" class="chip"></span>
+    <button id="sound" class="quiet" aria-label="Turn sound on" aria-pressed="false">♪ Sound off</button>
+    <button id="motion" class="quiet" aria-pressed="false">Motion on</button>
+    <button id="atlas-button" class="outline">Chapter map ↗</button>
+  </header>
+  <main id="play-screen">
+    <div class="scene-bar"><span class="scene-number" id="scene-number"></span><h1 id="scene-name"></h1><span id="mode-label"></span><div id="pips" aria-label="Differences found"></div><strong id="remaining" aria-live="polite"></strong></div>
+    <div id="panels" tabindex="0" aria-label="Compare the original on the left with the variation on the right. Click either picture to mark differences. Use arrow keys and Enter for a precise keyboard cursor.">
+      <div class="picture" data-side="a"><span class="picture-tag">A <b>ORIGINAL</b></span><canvas id="scene-a" width="600" height="570" role="img" aria-label="Original illustration"></canvas><div class="markers" id="marks-a"></div></div>
+      <div class="picture" data-side="b"><span class="picture-tag">B <b>THE VARIATION</b></span><canvas id="scene-b" width="600" height="570" role="img" aria-label="Illustration containing eight subtle differences"></canvas><div class="markers" id="marks-b"></div></div>
+    </div>
+    <footer class="bottom-bar"><div class="timer-box"><span class="micro" id="time-label">TIME LEFT</span><strong id="timer"></strong><div class="time-track"><div id="time-fill"></div></div></div><span class="stat">✦ <b id="streak">0</b> streak</span><span class="stat">× <b id="misses">0</b> misses</span><span class="instructions">Spot a change. Tap either picture.</span><button id="restart" class="quiet">↺ Restart</button><button id="hint" class="hint-button">✧ Hint <b id="hints">3</b><kbd>H</kbd></button></footer>
+    <div id="toast" role="status" aria-live="polite"></div>
+  </main>
+  <section id="map-screen" hidden aria-label="Chapter map and mode selection">
+    <div class="map-heading"><div><span class="eyebrow">THE LITTLE THINGS ARE THE BIG ADVENTURE</span><h1>Eighteen places. A sharper eye.</h1><p>144 hidden changes · 6 kinds of detail · 3 hints in every scene</p></div><button id="resume" class="primary">Return to the hunt ↗</button></div>
+    <div class="mode-strip" role="group" aria-label="Choose game mode"></div>
+    <div id="chapters"></div>
+    <div class="map-foot"><span>YOUR ATLAS <b id="total-stars"></b></span><span>All places are open. Wander at your own pace.</span><span>SMALL DETAILS. GREAT DISCOVERIES.</span></div>
+  </section>
+  <section id="result" class="result-backdrop" hidden role="dialog" aria-modal="true" aria-label="Scene result"><div class="result-card"><span class="eyebrow">A PAGE IN YOUR ATLAS</span><div id="result-stars" class="result-stars"></div><h1 id="result-title"></h1><p id="result-copy"></p><div id="result-stats"></div><button id="next" class="primary"></button><button id="result-map" class="outline">Explore the chapter map</button></div></section>
+</div>
+<script src="scene-catalog.js"></script><script src="difference-engine.js"></script><script src="illustration-tools.js"></script><script src="scene-painter.js"></script><script src="game-state.js"></script><script src="audio.js"></script><script src="hud.js"></script><script src="input.js"></script>
+</body></html>
