@@ -19,6 +19,9 @@ import { fileURLToPath } from 'node:url';
 import { buildDossier } from './vendor/makefun-game.ts';
 import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTES, INDEX_HTML_MAX_BYTES, type DossierCaps } from './vendor/makefun-game.ts';
 
+// This atlas pairs eighteen original little worlds; its title is metadata, while the kit handles packaging.
+export const ENTRY_TITLE = '18 Scenes x 8 Differences: Atlas of Small Things Spot-the-Difference, 6 Change Types, 4 Modes, 3 Hints';
+
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
